@@ -32,11 +32,6 @@
     background-color: rgba(123, 47, 255, 0.35);
     color: #ffffff;
   }
-
-  select option {
-    background-color: #141414;
-    color: #ffffff;
-  }
 }
 
 @layer utilities {
